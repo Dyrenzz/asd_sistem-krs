@@ -151,3 +151,5 @@ public class GraphKurikulum {
         return daftarMK[index];
     }
 }
+
+// Rizal Ghany Cahyadi (255150200111059)
