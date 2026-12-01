@@ -9,7 +9,7 @@ public class Main {
             // o) Baca semua data dari file matakuliah, prasyarat, dan mhs.
             FileLoader.BarisMatakuliah[] daftarBarisMK = FileLoader.muatMatakuliah(path_matakuliah);
             FileLoader.BarisPrasyarat[] daftarBarisPrasyarat = FileLoader.muatPrasyarat(path_prasyarat);
-            FileLoader.DataMahasiswa dataMhs = FileLoader.muatMahasiswa(path_prasyarat);
+            FileLoader.DataMahasiswa dataMhs = FileLoader.muatMahasiswa(path_mhs);
 
             // o) Inisialisasi graph  
             GraphKurikulum graph = new GraphKurikulum(daftarBarisMK.length);
